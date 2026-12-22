@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Стафф сайта — St. Flood</title>
+  <link rel="icon" href="img/avatar.jpg">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .staff-tree { display: flex; flex-direction: column; align-items: center; gap: 14px; margin-top: 10px; }
+    .staff-level { width: 100%; display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; }
+    .staff-level .admin { width: min(320px, 92vw); }
+    .staff-rank {
+      width: 100%;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--text-dim2);
+      margin-bottom: -4px;
+    }
+    .staff-sep {
+      width: min(520px, 90%);
+      height: 3px;
+      background: linear-gradient(90deg, transparent, rgba(var(--accent-rgb),.95), rgba(var(--accent2-rgb),.95), transparent);
+      box-shadow: 0 0 12px rgba(var(--accent-rgb),.35);
+      border-radius: 2px;
+      position: relative;
+    }
+    .staff-sep::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 10px;
+      height: 10px;
+      background: var(--accent-hi);
+      transform: translate(-50%, -50%) rotate(45deg);
+      box-shadow: 0 0 10px rgba(var(--accent2-rgb),.8);
+    }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-left">
+    <button type="button" class="menu-toggle" id="menuToggle" title="Открыть меню">☰</button>
+    <img class="header-avatar" src="img/avatar.jpg" alt="avatar">
+    <div class="header-title">St. Flood</div>
+  </div>
+  <div class="header-center">Сайт флуда St. Flood</div>
+  <div class="header-boards">
+    <a class="header-board-btn" href="doshka-pocheta.html" title="Доска почёта">Почёт</a>
+    <a class="header-board-btn" href="doshka-pozora.html" title="Доска позора">Позор</a>
+  </div>
+  <div class="header-right" id="hdrAuth"></div>
+</header>
+<div class="sep"></div>
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+<nav class="sidebar" id="sidebar">
+  <button type="button" class="sidebar-close" id="sidebarClose" title="Закрыть меню">✕</button>
+  <div class="sidebar-logo">St. Flood</div>
+  <div class="sidebar-center">Навигация</div>
+  <div class="tabs">
+    <a href="index.html"><span class="ico">🏠</span>Основное</a>
+    <a href="links.html"><span class="ico">🔗</span>Связи</a>
+    <a href="admins.html"><span class="ico">👑</span>Админы</a>
+    <a href="staff.html" class="active"><span class="ico">🛠️</span>Стафф сайта</a>
+    <a href="users.html"><span class="ico">👥</span>Пользователи</a>
+    <a href="about.html"><span class="ico">📌</span>Подробнее</a>
+  </div>
+  <div class="sidebar-user" id="sidebarUser"></div>
+</nav>
+
+<div class="content">
+
+  <div class="admins-title">Иерархия стаффа сайта</div>
+
+  <div class="staff-tree">
+
+    <div class="staff-rank">I уровень</div>
+    <div class="staff-level">
+      <div class="admin">
+        <div class="admin-num">I</div>
+        <div class="admin-name">The Last Couteaux</div>
+        <div class="admin-role">Владелец</div>
+        <img src="img/tlcava.png" alt="The Last Couteaux">
+      </div>
+    </div>
+
+    <div class="staff-sep"></div>
+
+    <div class="staff-rank">II уровень</div>
+    <div class="staff-level">
+      <div class="admin">
+        <div class="admin-num">II</div>
+        <div class="admin-name">—</div>
+        <div class="admin-role">Совладелец</div>
+        <img src="img/avatar.jpg" alt="Совладелец">
+      </div>
+    </div>
+
+    <div class="staff-sep"></div>
+
+    <div class="staff-rank">III уровень</div>
+    <div class="staff-level">
+      <div class="admin">
+        <div class="admin-num">III</div>
+        <div class="admin-name">—</div>
+        <div class="admin-role">Главный помощник</div>
+        <img src="img/avatar.jpg" alt="Главный помощник">
+      </div>
+    </div>
+
+    <div class="staff-sep"></div>
+
+    <div class="staff-rank">IV уровень</div>
+    <div class="staff-level">
+      <div class="admin">
+        <div class="admin-num">IV</div>
+        <div class="admin-name">—</div>
+        <div class="admin-role">Главный тестер</div>
+        <img src="img/avatar.jpg" alt="Главный тестер">
+      </div>
+    </div>
+
+    <div class="staff-sep"></div>
+
+    <div class="staff-rank">V уровень</div>
+    <div class="staff-level">
+      <div class="admin">
+        <div class="admin-num">V</div>
+        <div class="admin-name">—</div>
+        <div class="admin-role">Помощник главного тестера</div>
+        <img src="img/avatar.jpg" alt="Помощник главного тестера">
+      </div>
+    </div>
+
+    <div class="staff-sep"></div>
+
+    <div class="staff-rank">VI уровень</div>
+    <div class="staff-level">
+      <div class="admin">
+        <div class="admin-num">VI</div>
+        <div class="admin-name">—</div>
+        <div class="admin-role">Тестер</div>
+        <img src="img/avatar.jpg" alt="Тестер">
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/vendor/supabase.min.js"></script>
+<script src="js/auth.js"></script>
+<script>initAuth();</script>
+<script src="js/menu.js"></script>
+</body>
+</html>
+
+
+
+
+
+

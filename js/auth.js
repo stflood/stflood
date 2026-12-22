@@ -134,17 +134,7 @@ function logout() {
 function renderHdrAuth() {
   var box = byId('hdrAuth');
   if (!box) return;
-  if (!currentUser) {
-    box.innerHTML =
-      '<button type="button" class="hdr-btn" id="hdrLogin">Войти</button>' +
-      '<button type="button" class="hdr-btn hdr-btn-prim" id="hdrReg">Регистрация</button>';
-    var lb = byId('hdrLogin');
-    var rb = byId('hdrReg');
-    if (lb) lb.onclick = function () { openAuthModal('login'); };
-    if (rb) rb.onclick = function () { openAuthModal('reg'); };
-  } else {
-    box.innerHTML = '';
-  }
+  box.innerHTML = '';
 }
 
 
@@ -152,7 +142,7 @@ function renderHdrAuth() {
 function renderSidebarUser() {
   var box = byId('sidebarUser');
   if (!box) return;
-if (!currentUser) {
+  if (!currentUser) {
     box.innerHTML =
       '<div class="sidebar-user-top">' +
         '<div class="sidebar-user-ava">' +
@@ -162,16 +152,8 @@ if (!currentUser) {
           '<div class="su-name">Гость</div>' +
           '<div class="su-role">не в сети</div>' +
         '</div>' +
-      '</div>' +
-      '<div class="su-links">' +
-        '<button type="button" class="su-btn" id="suLogin">Войти</button>' +
-        '<button type="button" class="su-btn su-btn-prim" id="suReg">Регистрация</button>' +
       '</div>';
-    var lb = byId('suLogin');
-    var rb = byId('suReg');
-    if (lb) lb.onclick = function () { openAuthModal('login'); };
-    if (rb) rb.onclick = function () { openAuthModal('reg'); };
-return;
+    return;
   }
   var avatarEl = avatarHtml(currentUser.avatar, 36);
   var adminLink = isStaff(currentUser.role)

@@ -1,14 +1,13 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Пользователи — St. Flood</title>
-<link rel="icon" href="img/avatar.jpg">
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Пользователи — St. Flood</title>
+  <link rel="icon" href="img/avatar.jpg">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
 
 <header class="header">
   <div class="header-left">
@@ -17,6 +16,10 @@
     <div class="header-title">St. Flood</div>
   </div>
   <div class="header-center">Сайт флуда St. Flood</div>
+  <div class="header-boards">
+    <a class="header-board-btn" href="doshka-pocheta.html" title="Доска почёта">Почёт</a>
+    <a class="header-board-btn" href="doshka-pozora.html" title="Доска позора">Позор</a>
+  </div>
   <div class="header-right" id="hdrAuth"></div>
 </header>
 <div class="sep"></div>
@@ -27,20 +30,24 @@
   <div class="sidebar-logo">St. Flood</div>
   <div class="sidebar-center">Навигация</div>
   <div class="tabs">
-    <a href='index.html'><span class='ico'>🏠</span>Основное</a>
-    <a href='links.html'><span class='ico'>🔗</span>Связи</a>
-    <a href='admins.html'><span class='ico'>👑</span>Админы</a>
-<a href='users.html' class="active"><span class='ico'>👥</span>Пользователи</a>
+    <a href="index.html"><span class="ico">🏠</span>Основное</a>
+    <a href="links.html"><span class="ico">🔗</span>Связи</a>
+    <a href="admins.html"><span class="ico">👑</span>Админы</a>
+    <a href="staff.html"><span class="ico">🛠️</span>Стафф сайта</a>
+    <a href="users.html" class="active"><span class="ico">👥</span>Пользователи</a>
+    <a href="about.html"><span class="ico">📌</span>Подробнее</a>
   </div>
   <div class="sidebar-user" id="sidebarUser"></div>
-
 </nav>
 
-
 <div class="content">
-  <div class="users-panel">
-    <div class="users-panel-title">Зарегистрированные пользователи</div>
-    <div class="users-list" id="usersList"></div>
+  <div class="users-panel" style="padding:28px 20px;">
+    <div class="users-panel-title">Пользователи</div>
+    <div class="users-list" id="usersList">
+      <div style="text-align:center; padding:48px 16px; font-size:34px; font-weight:900; letter-spacing:2px; color:#ff3b3b; text-transform:uppercase; text-shadow:0 0 18px rgba(255,0,0,.35);">
+        ПОКА НЕ ДОБАВЛЕНО
+      </div>
+    </div>
   </div>
 </div>
 
@@ -48,8 +55,6 @@
 <script src="js/vendor/supabase.min.js"></script>
 <script src="js/auth.js"></script>
 <script>initAuth();</script>
-<script src="js/users.js"></script>
-
 <script src="js/menu.js"></script>
 </body>
 </html>
