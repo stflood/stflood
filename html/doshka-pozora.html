@@ -4,22 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Доска позора — St. Flood</title>
-  <link rel="icon" href="img/avatar.jpg">
-  <script src="js/theme.js"></script>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="../img/avatar.jpg">
+  <script src="../js/theme.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 
 <header class="header">
   <div class="header-left">
     <button type="button" class="menu-toggle" id="menuToggle" title="Открыть меню">☰</button>
-    <img class="header-avatar" src="img/avatar.jpg" alt="avatar">
+    <img class="header-avatar" src="../img/avatar.jpg" alt="avatar">
     <div class="header-title">St. Flood</div>
   </div>
   <div class="header-center">Сайт флуда St. Flood</div>
   <div class="header-boards">
     <a class="header-board-btn" href="doshka-pocheta.html" title="Доска почёта">Почёт</a>
     <a class="header-board-btn" href="doshka-pozora.html" title="Доска позора">Позор</a>
+    <a class="header-board-btn" href="https://stflood.github.io/cataclismo/" target="_blank" rel="noopener" title="Портфолио Cataclismo">Портфолио</a>
   </div>
   <div class="header-right" id="hdrAuth"></div>
 </header>
@@ -31,7 +32,7 @@
   <div class="sidebar-logo">St. Flood</div>
   <div class="sidebar-center">Навигация</div>
   <div class="tabs">
-    <a href="index.html"><span class="ico">🏠</span>Основное</a>
+    <a href="../index.html"><span class="ico">🏠</span>Основное</a>
     <a href="links.html"><span class="ico">🔗</span>Связи</a>
     <a href="admins.html"><span class="ico">👑</span>Админы</a>
     <a href="staff.html"><span class="ico">🛠️</span>Стафф сайта</a>
@@ -46,18 +47,20 @@
   <div class="users-panel" style="padding:18px;">
     <div class="users-panel-title">Доска позора</div>
     <div style="display:flex;justify-content:center;margin-top:12px;">
-      <img src="img/pozora.png" alt="Доска позора" style="display:block;width:min(100%, 1180px);max-height:86vh;object-fit:contain;border:1px solid rgba(var(--accent-rgb),.35);background:#000;">
+      <img src="../img/pozora.png" alt="Доска позора" style="display:block;width:min(100%, 1180px);max-height:86vh;object-fit:contain;border:1px solid rgba(var(--accent-rgb),.35);background:#000;">
     </div>
   </div>
 </div>
 
-<script src="js/config.js"></script>
-<script src="js/vendor/supabase.min.js"></script>
-<script src="js/auth.js"></script>
+<script src="../js/config.js"></script>
+<script src="../js/vendor/supabase.min.js"></script>
+<script src="../js/auth.js"></script>
 <script>initAuth();</script>
-<script src="js/menu.js"></script>
+<script src="../js/menu.js"></script>
 </body>
 </html>
+
+
 
 
 

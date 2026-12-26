@@ -117,7 +117,7 @@ function renderMustChangeBanner() {
   bar.className = 'mustchange-bar';
   bar.innerHTML =
     'Администрация просит сменить ник — без этого ты не сможешь писать в поддержку. ' +
-    '<a href="profile.html">Сменить ник</a>';
+    '<a href="' + (location.pathname.toLowerCase().indexOf('/html/') !== -1 ? '' : 'html/') + 'profile.html">Сменить ник</a>';
   document.body.insertBefore(bar, document.body.firstChild);
 }
 
@@ -157,13 +157,13 @@ function renderSidebarUser() {
   }
   var avatarEl = avatarHtml(currentUser.avatar, 36);
   var adminLink = isStaff(currentUser.role)
-    ? '<a class="su-btn" href="admin.html">Админка</a>'
+    ? '<a class="su-btn" href="' + (location.pathname.toLowerCase().indexOf('/html/') !== -1 ? '' : 'html/') + 'admin.html">Админка</a>'
     : '';
   box.innerHTML =
     '<div class="sidebar-user-top">' +
       '<div class="sidebar-user-ava">' + avatarEl + '</div>' +
       '<div class="sidebar-user-info">' +
-        '<a class="su-nick" href="profile.html" title="Открыть профиль">' + esc(currentUser.nick) + '</a>' +
+        '<a class="su-nick" href="' + (location.pathname.toLowerCase().indexOf('/html/') !== -1 ? '' : 'html/') + 'profile.html" title="Открыть профиль">' + esc(currentUser.nick) + '</a>' +
         '<div class="su-role">' + roleLabel(currentUser.role) + '</div>' +
       '</div>' +
     '</div>' +
@@ -373,3 +373,4 @@ async function initAuth() {
 
 setInterval(heartbeatPresence, 10000);
 setInterval(refreshPresence, 12000);
+

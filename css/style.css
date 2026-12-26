@@ -2406,3 +2406,63 @@ body::after {
   outline: none;
   border-color: var(--accent);
 }
+
+/* ===================== WINTER THEME ===================== */
+[data-theme="winter"] {
+  --bg: #0b1220;
+  --panel: #121c2e;
+  --input-bg: #172235;
+  --modal-bg: #121c2e;
+  --sticky-bg: #0f1a2b;
+  --text: #eef6ff;
+  --text-strong: #ffffff;
+  --text-dim: #cfe3f7;
+  --text-dim2: #9fb7d3;
+  --text-soft: #e7f2ff;
+  --accent: #9fd7ff;
+  --accent-hi: #d8f1ff;
+  --accent-lite: #bfe8ff;
+  --accent-rgb: 159,215,255;
+  --accent2-rgb: 216,241,255;
+  --accent3-rgb: 120,190,255;
+  --accent-hi-rgb: 216,241,255;
+  --ok: #8ee6b8;
+  --ok-rgb: 142,230,184;
+  --info: #9fd7ff;
+  --info-rgb: 159,215,255;
+  --danger: #ff7b8a;
+  --danger-rgb: 255,123,138;
+  --red: #ff7b8a;
+  --red-rgb: 255,123,138;
+  --yellow: #ffe08a;
+  --gold: #ffd36a;
+  --danger-soft: #ff9aa6;
+  --border: #2a3f5f;
+  --ach-warn: #ffe08a;
+  --ach-warn-bg: rgba(255,224,138,.12);
+  --ach-warn-border: rgba(255,224,138,.4);
+  --grad-rainbow: linear-gradient(90deg, #9fd7ff, #ffffff, #bfe8ff, #9fd7ff);
+  --grad-btn: linear-gradient(180deg, #7ec8ff 0%, #4ea7e6 100%);
+  --grad-btn-hover: linear-gradient(180deg, #bfe8ff 0%, #7ec8ff 100%);
+  --grad-btn-cults: linear-gradient(180deg, #8fd3ff 0%, #4e9fd8 100%);
+  --grad-ach: linear-gradient(90deg, #9fd7ff, #ffffff);
+  --grad-bubble: linear-gradient(135deg, rgba(159,215,255,.10), rgba(255,255,255,.04));
+}
+
+
+
+/* extra snowy feel */
+html[data-theme="winter"] .sidebar,
+html[data-theme="winter"] .profile-panel,
+html[data-theme="winter"] .game-panel,
+html[data-theme="winter"] .admin-block {
+  box-shadow: 0 0 0 1px rgba(159,215,255,0.08), 0 8px 24px rgba(80,140,200,0.10);
+}
+html[data-theme="winter"] .cap,
+html[data-theme="winter"] .header-title {
+  text-shadow: 0 0 10px rgba(159,215,255,0.25);
+}
+
+
+
+
