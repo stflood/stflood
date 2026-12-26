@@ -2332,3 +2332,77 @@ body::after {
   .admin-card { width: 100%; }
   .code-wrap { margin: 20px auto; }
 }
+
+/* ===== themes ===== */
+:root[data-theme="ph"] {
+  --bg: #0b0b0b;
+  --panel: #141414;
+  --input-bg: #1a1a1a;
+  --modal-bg: #141414;
+  --sticky-bg: #111111;
+  --text: #f2f2f2;
+  --text-strong: #ffffff;
+  --text-dim: #d0d0d0;
+  --text-dim2: #a8a8a8;
+  --text-soft: #e6e6e6;
+  --accent: #ff9900;
+  --accent-hi: #ffb347;
+  --accent-lite: #ff9900;
+  --accent-rgb: 255,153,0;
+  --accent2-rgb: 255,179,71;
+  --accent3-rgb: 255,153,0;
+  --accent-hi-rgb: 255,179,71;
+  --ok: #7bd88f;
+  --ok-rgb: 123,216,143;
+  --info: #ff9900;
+  --info-rgb: 255,153,0;
+  --danger: #ff5a5a;
+  --danger-rgb: 255,90,90;
+  --red: #ff5a5a;
+  --red-rgb: 255,90,90;
+  --yellow: #ffb347;
+  --gold: #ff9900;
+  --danger-soft: #ff7b7b;
+  --border: #2a2a2a;
+  --ach-warn: #ffb347;
+  --ach-warn-bg: rgba(255,153,0,.12);
+  --ach-warn-border: rgba(255,153,0,.4);
+  --grad-rainbow: linear-gradient(90deg, #ff9900, #ffb347, #ff9900);
+  --grad-btn: linear-gradient(180deg, #ff9900 0%, #ff7a00 100%);
+  --grad-btn-hover: linear-gradient(180deg, #ffb347 0%, #ff9900 100%);
+  --grad-btn-cults: linear-gradient(180deg, #ff9900 0%, #cc6f00 100%);
+  --grad-ach: linear-gradient(90deg, #ff9900, #ffb347);
+  --grad-bubble: linear-gradient(135deg, rgba(255,153,0,.08), rgba(255,153,0,.04));
+  --grad-warn: linear-gradient(90deg, rgba(255,153,0,.10), rgba(255,153,0,.04));
+}
+
+.theme-switcher {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+.theme-switcher-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-dim2);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.theme-select {
+  width: 100%;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+.theme-select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
