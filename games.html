@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Игры — St. Flood</title>
+  <link rel="icon" href="img/avatar.jpg">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .games-wrap { max-width: 980px; margin: 0 auto; }
+    .games-grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(180px,1fr)); gap:12px; margin-bottom:18px; }
+    .game-pick { padding:14px; border:1px solid rgba(var(--accent-rgb),.45); background:rgba(0,0,0,.35); color:var(--text); cursor:pointer; font-weight:800; text-transform:uppercase; letter-spacing:1px; }
+    .game-pick.active, .game-pick:hover { border-color: var(--accent); box-shadow: 0 0 12px rgba(var(--accent-rgb),.2); }
+    .game-panel { border:1px solid rgba(var(--accent-rgb),.35); background:rgba(0,0,0,.35); padding:16px; }
+    .game-title { font-size:24px; font-weight:900; margin-bottom:10px; color:var(--accent); text-transform:uppercase; }
+    .game-note { color:var(--text-dim); margin-bottom:12px; }
+    .game-area { display:flex; flex-direction:column; align-items:center; gap:10px; }
+    .game-controls { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:10px; }
+    .gbtn { padding:10px 14px; border:1px solid rgba(var(--accent-rgb),.6); background:transparent; color:var(--text); cursor:pointer; font-weight:700; }
+    .gbtn:hover { background:rgba(var(--accent-rgb),.12); }
+    #snakeCanvas { background:#111; border:1px solid rgba(var(--accent-rgb),.5); max-width:100%; height:auto; touch-action:none; }
+    .ms-grid { display:grid; gap:4px; user-select:none; }
+    .ms-cell { width:34px; height:34px; display:flex; align-items:center; justify-content:center; background:#1a1a1a; border:1px solid #444; cursor:pointer; font-weight:800; }
+    .ms-cell.open { background:#111; cursor:default; }
+    .ms-cell.flag { color:#ffcc00; }
+    .ttt-grid { display:grid; grid-template-columns:repeat(3,90px); gap:8px; }
+    .ttt-cell { width:90px; height:90px; font-size:42px; font-weight:900; display:flex; align-items:center; justify-content:center; background:#1a1a1a; border:1px solid rgba(var(--accent-rgb),.45); cursor:pointer; }
+    .game-stats { font-weight:700; color:var(--text-dim); }
+    @media (max-width:600px){ .ttt-grid{grid-template-columns:repeat(3,72px);} .ttt-cell{width:72px;height:72px;font-size:34px;} .ms-cell{width:30px;height:30px;} }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-left">
+    <button type="button" class="menu-toggle" id="menuToggle" title="Открыть меню">☰</button>
+    <img class="header-avatar" src="img/avatar.jpg" alt="avatar">
+    <div class="header-title">St. Flood</div>
+  </div>
+  <div class="header-center">Сайт флуда St. Flood</div>
+  <div class="header-boards">
+    <a class="header-board-btn" href="doshka-pocheta.html" title="Доска почёта">Почёт</a>
+    <a class="header-board-btn" href="doshka-pozora.html" title="Доска позора">Позор</a>
+  </div>
+  <div class="header-right" id="hdrAuth"></div>
+</header>
+<div class="sep"></div>
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+<nav class="sidebar" id="sidebar">
+  <button type="button" class="sidebar-close" id="sidebarClose" title="Закрыть меню">✕</button>
+  <div class="sidebar-logo">St. Flood</div>
+  <div class="sidebar-center">Навигация</div>
+  <div class="tabs">
+    <a href="index.html"><span class="ico">🏠</span>Основное</a>
+    <a href="links.html"><span class="ico">🔗</span>Связи</a>
+    <a href="admins.html"><span class="ico">👑</span>Админы</a>
+    <a href="staff.html"><span class="ico">🛠️</span>Стафф сайта</a>
+    <a href="users.html"><span class="ico">👥</span>Пользователи</a>
+    <a href="about.html"><span class="ico">📌</span>Подробнее</a>
+    <a href="games.html" class="active"><span class="ico">🎮</span>Игры</a>
+  </div>
+  <div class="sidebar-user" id="sidebarUser"></div>
+</nav>
+
+<div class="content">
+  <div class="games-wrap">
+    <div class="profile-panel" style="margin-bottom:16px;">
+      <div class="cap" style="margin-bottom:10px;">Игры</div>
+      <div class="game-note">Мини-игры прямо на сайте. Выбери игру ниже.</div>
+      <div class="games-grid">
+        <button class="game-pick active" data-game="snake">Змейка</button>
+        <button class="game-pick" data-game="mines">Сапёр</button>
+        <button class="game-pick" data-game="ttt">Крестики-нолики</button>
+      </div>
+    </div>
+
+    <div class="game-panel">
+      <div class="game-title" id="gameTitle">Змейка</div>
+      <div class="game-note" id="gameNote"></div>
+      <div class="game-area" id="gameArea"></div>
+      <div class="game-controls" id="gameControls"></div>
+    </div>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/vendor/supabase.min.js"></script>
+<script src="js/auth.js"></script>
+<script>initAuth();</script>
+<script src="js/menu.js"></script>
+<script src="js/games.js"></script>
+</body>
+</html>
+
+
+
+
